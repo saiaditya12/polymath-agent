@@ -1,0 +1,15 @@
+{
+  "account": "YOUR_ALIAS",
+  "exercises": [
+    {
+      "id": "COPY_ID_FROM_DISCOVER",
+      "title": "COPY_EXACT_TITLE_FROM_DISCOVER",
+      "collegeAuthorized": false,
+      "ungraded": false,
+      "aiAllowed": false,
+      "allowPlatformRun": false,
+      "allowSubmit": false,
+      "allowFinalize": false
+    }
+  ]
+}
